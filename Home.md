@@ -57,6 +57,8 @@ server applications, libraries and CLI tools.
 Nrgy is the all-in-one package with optional dependencies for particular
 integrations.
 
+Basic installation:
+
 ```
 npm install nrgy
 ```
